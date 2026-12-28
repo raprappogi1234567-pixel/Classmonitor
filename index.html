@@ -15,6 +15,49 @@ main{padding:30px clamp(18px,4vw,54px);max-width:1440px;width:100%;margin:auto}.
 .page{display:none}.page.active{display:block}.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:20px 0}.card,.panel{background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:18px}.stat-label{color:var(--muted);font-size:12px}.stat{font-size:30px;font-weight:850;margin-top:4px}.stat-icon{font-size:19px}.section-title{font-size:18px;font-weight:800;margin:0 0 13px}.quick{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.quick .panel{min-height:135px}.quick h3{margin:5px 0;font-size:16px}.quick p{color:var(--muted);font-size:13px;margin:0 0 13px}.primary{background:var(--blue);color:white}.secondary{background:#263750;color:#e6edf8}.success{background:var(--green);color:#052719}.danger{background:#49232b;color:#ffc2c6}.outline{background:transparent;border:1px solid var(--line);color:var(--text)}.full{width:100%}
 .callbox{background:linear-gradient(145deg,#142642,#101a2c);border:1px solid #29446c;border-radius:20px;padding:30px;text-align:center;margin:16px 0}.callname{font-size:clamp(27px,5vw,43px);font-weight:850;letter-spacing:-1px;margin:12px 0}.callhint{color:#a9bad2;font-size:12px;letter-spacing:1.3px;font-weight:800}.actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}.progress{height:8px;background:#263750;border-radius:20px;overflow:hidden}.progress span{display:block;height:100%;background:var(--green);width:0}.row{display:flex;align-items:center;justify-content:space-between;gap:12px}.muted{color:var(--muted)}.small{font-size:12px}.field{display:grid;gap:7px;margin:13px 0}.field label{font-size:13px;font-weight:750}.field textarea,.field input,.field select{width:100%;background:#0c1728;border:1px solid var(--line);border-radius:11px;color:var(--text);padding:12px;outline:none}.field textarea{min-height:110px;resize:vertical}.field input:focus,.field textarea:focus,.field select:focus{border-color:#5b8df7}.three{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.statushead{display:flex;gap:8px;align-items:center;font-weight:850}.dot{width:9px;height:9px;border-radius:50%}.abs{color:#ff8790}.late{color:#f3c36b}.exc{color:#9fc0ff}.present{color:#67d9a8}.list{display:grid;gap:8px}.student{display:flex;justify-content:space-between;align-items:center;padding:10px 12px;border-radius:10px;background:#0e192b;border:1px solid #1e304a;gap:8px}.tag{font-size:11px;font-weight:800;padding:4px 8px;border-radius:20px;background:#23344e;color:#c9d7e9}.tag.abs{background:#48232b;color:#ffabb1}.tag.late{background:#46351e;color:#f5cd85}.tag.exc{background:#243654;color:#b6ceff}.tag.present{background:#173c32;color:#8be4bc}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}.tabs button{padding:8px 12px}.empty{padding:24px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:12px}.groupgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin-top:16px}.group{background:#0e192b;border:1px solid var(--line);border-radius:13px;padding:14px}.group h3{margin:0 0 10px}.group ol{margin:0;padding-left:20px;color:#c5d1e2;font-size:13px}.tablewrap{overflow:auto}table{border-collapse:collapse;width:100%;min-width:500px}th,td{text-align:left;padding:11px;border-bottom:1px solid var(--line);font-size:13px}th{color:var(--muted)}.toast{position:fixed;bottom:20px;right:20px;background:#173c32;border:1px solid #287456;color:#b6f3d7;padding:12px 16px;border-radius:12px;display:none;z-index:5}.mobilebar{display:none}
 @media(max-width:850px){.app{display:block}.sidebar{display:none}.mobilebar{display:flex;position:sticky;top:0;z-index:4;background:#0e192b;border-bottom:1px solid var(--line);padding:9px;gap:5px;overflow:auto}.mobilebar button{white-space:nowrap;padding:9px 11px;font-size:12px}.cards{grid-template-columns:repeat(2,1fr)}.quick,.three{grid-template-columns:1fr}main{padding:22px 15px}.top{align-items:flex-start}.datepill{font-size:11px}}
+
+/* White + green visual refresh */
+:root{--bg:#f4faf6;--panel:#ffffff;--panel2:#e8f5ec;--line:#d7e8dc;--text:#183326;--muted:#668071;--blue:#16834b;--green:#20a464;--red:#d94b58;--amber:#c88719;--purple:#8062c5}
+body{background:var(--bg);color:var(--text)}
+.sidebar{background:#ffffff;border-right-color:var(--line)}
+.brandmark{background:#16834b;color:#fff}
+.nav button{color:#668071}
+.nav button.active,.nav button:hover{background:#e8f5ec;color:#146b3e}
+.side-note{color:#82988b}
+.eyebrow{color:#268353}
+.datepill{background:#fff;border-color:var(--line);color:var(--muted)}
+.card,.panel{background:#fff;border-color:var(--line);box-shadow:0 4px 18px rgba(24,76,46,.045)}
+.stat-label,.sub,.muted{color:var(--muted)}
+.primary{background:#16834b;color:#fff}
+.primary:hover{background:#116b3d}
+.secondary{background:#e8f5ec;color:#245a3b}
+.success{background:#d9f3e3;color:#12663a}
+.danger{background:#fde9eb;color:#a52f3b}
+.outline{background:#fff;border-color:var(--line);color:var(--text)}
+.callbox{background:linear-gradient(145deg,#e4f5e9,#f7fcf8);border-color:#b9dfc5}
+.callhint{color:#397a55}
+.callbox .muted{color:#668071}
+.progress{background:#e5efe8}
+.progress span{background:#20a464}
+.field textarea,.field input,.field select,
+#sectionSelect,#termSelect,#studentSearch,#newStudent{background:#fbfefc!important;border-color:var(--line)!important;color:var(--text)!important}
+.field input:focus,.field textarea:focus,.field select:focus{border-color:#20a464}
+.student,.group{background:#f8fcf9;border-color:var(--line);color:var(--text)}
+.group ol{color:#496655}
+.tag{background:#e8f5ec;color:#37664a}
+.tag.abs{background:#fde9eb;color:#b63b48}
+.tag.late{background:#fff3d9;color:#98650d}
+.tag.exc{background:#e9f0ff;color:#4666a6}
+.tag.present{background:#dff5e7;color:#167044}
+.abs{color:#c84350}.late{color:#a97517}.exc{color:#5575b5}.present{color:#16834b}
+.tabs .secondary{background:#edf5ef;color:#476b54}
+.empty{border-color:#cbded0;color:#718679}
+.toast{background:#e1f5e8;border-color:#a9d9b8;color:#145e36;box-shadow:0 8px 24px rgba(24,76,46,.12)}
+.mobilebar{background:#fff;border-bottom-color:var(--line)}
+.mobilebar button{color:#52715d}
+.mobilebar button.active{background:#e8f5ec;color:#146b3e}
+table th,td{border-bottom-color:var(--line)}
+
 </style>
 </head>
 <body>
